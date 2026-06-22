@@ -1,0 +1,708 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>500</width>
+    <height>709</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <widget class="QGroupBox" name="groupGCP">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>0</y>
+     <width>480</width>
+     <height>140</height>
+    </rect>
+   </property>
+   <property name="title">
+    <string>Ground Control Points</string>
+   </property>
+   <widget class="QgsMapLayerComboBox" name="gcpLayerCombo">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>20</y>
+      <width>320</width>
+      <height>27</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelGCPLayer">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>20</y>
+      <width>130</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Layer:</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelGCPIDField">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>57</y>
+      <width>130</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>ID field:</string>
+    </property>
+   </widget>
+   <widget class="QgsFieldComboBox" name="gcpIdCombo">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>57</y>
+      <width>320</width>
+      <height>27</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelGCPPrecision">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>96</y>
+      <width>130</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Precision (m):</string>
+    </property>
+   </widget>
+   <widget class="QDoubleSpinBox" name="gcpPrecision">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>100</y>
+      <width>320</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="decimals">
+     <number>3</number>
+    </property>
+    <property name="value">
+     <double>0.100000000000000</double>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QGroupBox" name="groupPhoto">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>150</y>
+     <width>480</width>
+     <height>171</height>
+    </rect>
+   </property>
+   <property name="title">
+    <string>Photo points</string>
+   </property>
+   <widget class="QgsMapLayerComboBox" name="photoLayerCombo">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>20</y>
+      <width>320</width>
+      <height>27</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelPhotoLayer">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>20</y>
+      <width>130</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Layer:</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelPhotoId">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>57</y>
+      <width>130</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>ID field:</string>
+    </property>
+   </widget>
+   <widget class="QgsFieldComboBox" name="photoIdCombo">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>57</y>
+      <width>320</width>
+      <height>27</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QgsFieldComboBox" name="photoNameCombo">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>94</y>
+      <width>320</width>
+      <height>27</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelPhotoName">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>94</y>
+      <width>130</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Photo name field:</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelPhotoPrecision">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>133</y>
+      <width>130</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Precision (px):</string>
+    </property>
+   </widget>
+   <widget class="QDoubleSpinBox" name="photoPrecision">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>134</y>
+      <width>320</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="decimals">
+     <number>2</number>
+    </property>
+    <property name="value">
+     <double>0.500000000000000</double>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QGroupBox" name="groupCamera">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>330</y>
+     <width>480</width>
+     <height>331</height>
+    </rect>
+   </property>
+   <property name="title">
+    <string>Camera</string>
+   </property>
+   <widget class="QLabel" name="labelSampleSize">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>57</y>
+      <width>130</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Sample size (mm):</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelFocal">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>94</y>
+      <width>130</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Focal distance (mm):</string>
+    </property>
+   </widget>
+   <widget class="QDoubleSpinBox" name="sampleSize">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>60</y>
+      <width>320</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="decimals">
+     <number>4</number>
+    </property>
+    <property name="value">
+     <double>0.008000000000000</double>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelShape">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>20</y>
+      <width>130</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Sensor shape (px):</string>
+    </property>
+   </widget>
+   <widget class="QSpinBox" name="length">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>23</y>
+      <width>150</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="maximum">
+     <number>99999</number>
+    </property>
+    <property name="value">
+     <number>4500</number>
+    </property>
+   </widget>
+   <widget class="QSpinBox" name="width">
+    <property name="geometry">
+     <rect>
+      <x>320</x>
+      <y>23</y>
+      <width>150</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="maximum">
+     <number>99999</number>
+    </property>
+    <property name="value">
+     <number>3000</number>
+    </property>
+   </widget>
+   <widget class="QDoubleSpinBox" name="focalValue">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>97</y>
+      <width>150</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="decimals">
+     <number>3</number>
+    </property>
+    <property name="value">
+     <double>34.145000000000003</double>
+    </property>
+   </widget>
+   <widget class="QDoubleSpinBox" name="focalStd">
+    <property name="geometry">
+     <rect>
+      <x>320</x>
+      <y>97</y>
+      <width>150</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="decimals">
+     <number>3</number>
+    </property>
+    <property name="value">
+     <double>0.007000000000000</double>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelPMFocal">
+    <property name="geometry">
+     <rect>
+      <x>300</x>
+      <y>98</y>
+      <width>20</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>±</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QDoubleSpinBox" name="x0Std">
+    <property name="geometry">
+     <rect>
+      <x>320</x>
+      <y>136</y>
+      <width>150</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="decimals">
+     <number>4</number>
+    </property>
+    <property name="value">
+     <double>0.006000000000000</double>
+    </property>
+   </widget>
+   <widget class="QDoubleSpinBox" name="x0Value">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>136</y>
+      <width>150</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="decimals">
+     <number>4</number>
+    </property>
+    <property name="minimum">
+     <double>-99.998999999999995</double>
+    </property>
+    <property name="maximum">
+     <double>9.999000000000001</double>
+    </property>
+    <property name="value">
+     <double>0.089400000000000</double>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelX0">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>132</y>
+      <width>130</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>X0 (mm):</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelPMX0">
+    <property name="geometry">
+     <rect>
+      <x>300</x>
+      <y>137</y>
+      <width>20</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>±</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelY0">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>172</y>
+      <width>130</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Y0 (mm):</string>
+    </property>
+   </widget>
+   <widget class="QDoubleSpinBox" name="y0Std">
+    <property name="geometry">
+     <rect>
+      <x>320</x>
+      <y>176</y>
+      <width>150</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="decimals">
+     <number>4</number>
+    </property>
+    <property name="value">
+     <double>0.005000000000000</double>
+    </property>
+   </widget>
+   <widget class="QDoubleSpinBox" name="y0Value">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>176</y>
+      <width>150</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="decimals">
+     <number>4</number>
+    </property>
+    <property name="minimum">
+     <double>-99.998999999999995</double>
+    </property>
+    <property name="maximum">
+     <double>99.998999999999995</double>
+    </property>
+    <property name="value">
+     <double>0.216800000000000</double>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelPMY0">
+    <property name="geometry">
+     <rect>
+      <x>300</x>
+      <y>177</y>
+      <width>20</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>±</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelPMK0">
+    <property name="geometry">
+     <rect>
+      <x>300</x>
+      <y>217</y>
+      <width>20</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>±</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelK0">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>212</y>
+      <width>130</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>K0</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelK1">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>246</y>
+      <width>130</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>K1 (mm⁻²)</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelPMK2">
+    <property name="geometry">
+     <rect>
+      <x>300</x>
+      <y>289</y>
+      <width>20</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>±</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelK2">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>283</y>
+      <width>130</width>
+      <height>27</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>K2 (mm⁻⁴)</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelPMK1">
+    <property name="geometry">
+     <rect>
+      <x>300</x>
+      <y>251</y>
+      <width>20</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>±</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="k0Value">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>218</y>
+      <width>150</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="inputMethodHints">
+     <set>Qt::ImhNone</set>
+    </property>
+    <property name="text">
+     <string>-3.9873286e-5</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="k0Std">
+    <property name="geometry">
+     <rect>
+      <x>320</x>
+      <y>218</y>
+      <width>150</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="inputMethodHints">
+     <set>Qt::ImhNone</set>
+    </property>
+    <property name="text">
+     <string>1.7546239e-6</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="k1Value">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>250</y>
+      <width>150</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="inputMethodHints">
+     <set>Qt::ImhNone</set>
+    </property>
+    <property name="text">
+     <string>-9.3625961e-5</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="k1Std">
+    <property name="geometry">
+     <rect>
+      <x>320</x>
+      <y>250</y>
+      <width>150</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="inputMethodHints">
+     <set>Qt::ImhNone</set>
+    </property>
+    <property name="text">
+     <string>6.9505364e-10</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="k2Value">
+    <property name="geometry">
+     <rect>
+      <x>150</x>
+      <y>287</y>
+      <width>150</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="inputMethodHints">
+     <set>Qt::ImhNone</set>
+    </property>
+    <property name="text">
+     <string>1.0931535e-7</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="k2Std">
+    <property name="geometry">
+     <rect>
+      <x>320</x>
+      <y>287</y>
+      <width>150</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="inputMethodHints">
+     <set>Qt::ImhNone</set>
+    </property>
+    <property name="text">
+     <string>1.6808194e-10</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QPushButton" name="runButton">
+   <property name="geometry">
+    <rect>
+     <x>390</x>
+     <y>670</y>
+     <width>100</width>
+     <height>28</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Run</string>
+   </property>
+  </widget>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>QgsFieldComboBox</class>
+   <extends>QComboBox</extends>
+   <header>qgsfieldcombobox.h</header>
+  </customwidget>
+  <customwidget>
+   <class>QgsMapLayerComboBox</class>
+   <extends>QComboBox</extends>
+   <header>qgsmaplayercombobox.h</header>
+  </customwidget>
+ </customwidgets>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,14 @@
+[general]
+name=BBA-QGIS
+description=Bundle Adjustment in QGIS
+version=0.1.0
+qgisMinimumVersion=3.44
+author=Christopher Dobb
+email=christopher.dobb@ufpr.br
+
+about=Bundle Block Adjustment tool for QGIS.
+
+category=Raster
+experimental=True
+deprecated=False
+icon=/assets/icon.png
